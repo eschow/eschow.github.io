@@ -6,7 +6,7 @@ Static homepage for Emily Mitnick, published with GitHub Pages from the `master`
 - Copy: `index.html`. Colors and sizes: the variables at the top of `style.css`.
 - Headshot: `headshot.jpg` (4:5 portrait, 760x950).
 - Social image: add a 1200x630 `og.png` (the page already points to it).
-- Newsroom project titles: add links to each project URL from the old site (see the TODO in `index.html`).
+- Newsroom project titles link to the project pages on the old eschow.com site.
 
 ## Domains
 - Primary: `esmitnick.com` (the `CNAME` file). GitHub Pages serves one custom domain per site.
