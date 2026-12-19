@@ -5,13 +5,13 @@ Status: `todo` → `drafting` → `review` (draft on a branch, waiting on Emily)
 
 | # | Item | Status | Where | Notes |
 |---|------|--------|-------|-------|
-| 1 | Link the six Newsroom years project titles to project pages | review | `index.html`, `projects/` | Pages rebuilt on this site at the old eschow.com paths (`/projects/YYYY/M/D/slug/`), so they survive the forward. Pages have title and award only so far: see item 7. |
+| 1 | Link the six Newsroom years project titles to project pages | review | `index.html`, `projects/` | Pages rebuilt on this site at the old eschow.com paths (`/projects/YYYY/M/D/slug/`), so they survive the forward. Content filled in under item 7. |
 | 2 | "Browse the archive →" link in Newsroom years | todo | `index.html`, `.news-copy` | Points at `#newsroom` (itself). Decide: link to an archive page, an external portfolio, or drop it. |
 | 3 | Case study pages for the three Selected work cards | todo | `index.html`, `#work` `.cards` | All three cards link to `#work`. Needs a page per case study (e.g. `work/agentic-development.html`). |
 | 4 | "All case studies →" link | todo | `index.html`, `.work-head` | Points at `#work`. Depends on #3: a `work/index.html` listing page, or drop the link. |
 | 5 | Social share image `og.png` (1200x630) | todo | repo root | `og:image` already points to it; the file doesn't exist yet, so link previews show no image. |
 | 6 | Forward eschow.com to esmitnick.com | todo | Registrar / DNS (outside this repo) | Emily's action. Keep the ImprovMX MX records. See README "Domains". If the registrar can forward with the path kept, old `eschow.com/projects/...` links land on the rebuilt pages instead of the homepage. |
-| 7 | Fill in the six project pages: description, role, link to the published story | todo | `tools/build_projects.py` (`PROJECTS`) | Content must come from the old eschow.com pages or the Post stories; eschow.com is blocked from cloud sessions, so Emily pastes it or allows the host. Edit `PROJECTS`, run the script, commit `projects/`. |
+| 7 | Fill in the six project pages: Post dek, Emily's notes, story links, full awards list, screenshots | review | `tools/build_projects.py` (`PROJECTS`), `projects/` | Taken from Emily's saved HTML copies of the old eschow.com pages (Dec 2026). Screenshots converted from PNG to JPEG. Story links still point at washingtonpost.com; not checked from here (host blocked). |
 
 ## How to work this list
 
