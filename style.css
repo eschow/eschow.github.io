@@ -144,3 +144,21 @@ h2 { font-size: 38px; letter-spacing: -0.01em; }
   .card { padding: 24px; }
   .headshot { max-width: 320px; }
 }
+
+/* project pages */
+.project { max-width: 760px; padding-top: 56px; padding-bottom: 80px; }
+.project .eyebrow a { color: inherit; text-decoration: none; }
+.project .eyebrow a:hover { text-decoration: underline; }
+.project h1 { font-size: 52px; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 16px; }
+.project .award { margin: 0 0 32px; font-size: 18px; color: var(--muted); }
+.project .role { font-weight: 600; }
+.project .actions { margin-top: 32px; }
+.project-more { background: var(--plum); color: #F7EFE6; }
+.project-more .wrap { padding-top: 72px; padding-bottom: 72px; }
+.project-more h2 { color: #F7EFE6; font-size: 30px; line-height: 1.2; margin-bottom: 24px; }
+.project-more .projects { display: flex; }
+@media (max-width: 720px) {
+  .project { padding-top: 32px; padding-bottom: 56px; }
+  .project h1 { font-size: 36px; }
+  .project-more .wrap { padding-top: 48px; padding-bottom: 48px; }
+}
