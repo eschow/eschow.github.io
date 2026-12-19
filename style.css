@@ -81,6 +81,7 @@ h2 { font-size: 38px; letter-spacing: -0.01em; }
 .cards { display: flex; flex-wrap: wrap; gap: 24px; }
 .card { flex: 1 1 320px; min-width: 0; text-decoration: none; background: var(--tint); border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
 .card:hover { color: inherit; box-shadow: 0 0 0 2px var(--rust) inset; }
+div.card:hover { box-shadow: none; } /* TEMP: cards are not links yet; remove when case studies return */
 .card .tag { font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--rust); }
 .card .title { font-family: var(--serif); font-size: 26px; line-height: 1.2; font-weight: 500; color: var(--plum); }
 .card .desc { font-size: 15px; color: var(--muted); }
