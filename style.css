@@ -77,7 +77,6 @@ h2 { font-size: 38px; letter-spacing: -0.01em; }
 .work { padding-top: 64px; padding-bottom: 96px; }
 .work-head { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: baseline; justify-content: space-between; margin-bottom: 32px; }
 .work-head h2 { margin: 0; }
-.work-head a { font-weight: 500; font-size: 15px; }
 .cards { display: flex; flex-wrap: wrap; gap: 24px; }
 .card { flex: 1 1 320px; min-width: 0; text-decoration: none; background: var(--tint); border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
 .card:hover { color: inherit; box-shadow: 0 0 0 2px var(--rust) inset; }
