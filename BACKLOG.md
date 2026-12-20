@@ -6,7 +6,7 @@ Status: `todo` → `drafting` → `review` (draft on a branch, waiting on Emily)
 | # | Item | Status | Where | Notes |
 |---|------|--------|-------|-------|
 | 1 | Link the six Newsroom years project titles to project pages | review | `index.html`, `projects/` | Pages rebuilt on this site at the old eschow.com paths (`/projects/YYYY/M/D/slug/`), so they survive the forward. Content filled in under item 7. |
-| 2 | "Browse the archive →" link in Newsroom years | todo | `index.html`, `.news-copy` | Points at `#newsroom` (itself). Decide: link to an archive page, an external portfolio, or drop it. |
+| 2 | "Browse the archive →" link in Newsroom years | review | `index.html`, `.news-copy` | Dropped (Emily's call): all six projects are linked right beside it and there is no archive page or outside archive to point to. |
 | 3 | Case study pages for the three Selected work cards | todo | `index.html`, `#work` `.cards` | All three cards link to `#work`. Needs a page per case study (e.g. `work/agentic-development.html`). |
 | 4 | "All case studies →" link | todo | `index.html`, `.work-head` | Points at `#work`. Depends on #3: a `work/index.html` listing page, or drop the link. |
 | 5 | Social share image `og.png` (1200x630) | todo | repo root | `og:image` already points to it; the file doesn't exist yet, so link previews show no image. |
