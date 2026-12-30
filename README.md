@@ -10,7 +10,7 @@ Static homepage for Emily Mitnick, published with GitHub Pages from the `master`
 
 ## Domains
 - Primary: `esmitnick.com` (the `CNAME` file). GitHub Pages serves one custom domain per site.
-- `eschow.com` can't be a second domain on this site. Forward it to `https://esmitnick.com` at the registrar or DNS host. If the forward keeps the path, old project links (`eschow.com/projects/...`) land on the rebuilt project pages; a plain redirect sends every old link to the homepage.
+- `eschow.com` can't be a second domain on this site, so it has its own tiny Pages site, `eschow/eschow-com-redirect`, which forwards every path to the same path on `https://esmitnick.com`. Old project links (`eschow.com/projects/...`) land on the rebuilt project pages.
 - GitHub's DNS records for the apex domain: four `A` records for `@` (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) and a `CNAME` for `www` pointing to `eschow.github.io`. Check GitHub's current Pages docs before changing DNS.
 - Email: `hello@esmitnick.com` forwards through ImprovMX. Keep its MX records when you change DNS.
 - Old URLs such as `/pet-photography` land on `404.html`, which redirects to the homepage.
